@@ -10,6 +10,6 @@ else
         --platform linux/amd64 \
         --tag radstudio/pa-radserver:latest \
         --tag radstudio/pa-radserver:florence \
-        --tag radstudio/pa-radserver:13.0 \
+        --tag radstudio/pa-radserver:13.2 \
         .
 fi
